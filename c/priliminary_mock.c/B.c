@@ -1,15 +1,20 @@
 #include <stdio.h>
 int main()
 {
-
-    long long int a;
+    long long int a, count = 0;
     scanf("%lld", &a);
-
-    if (a % 2 != 0 && a > 2)
+    long long int t[a];
+    for (int i = 0; i < a; i++)
     {
-        printf("YES\n");
+        scanf("%lld", &t[i]);
+        if (t[i] == 1 || t[i] == 0)
+        {
+            count = 1;
+        }
     }
 
+    if (count == 1)
+        printf("YES\n");
     else
         printf("NO\n");
 

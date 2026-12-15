@@ -1,15 +1,32 @@
 #include <stdio.h>
+#include <string.h>
 int main()
 {
 
-    long long int a, t = 5;
-    scanf("%lld", &a);
-    for (int i = 0; i <= a; i++)
-    {
-        t = 5+a * (a + 1 )/ 2;
-    }
+    char ar[1000];
+    scanf("%s", ar);
 
-    printf("%lld\n", t);
+    int count = 0;
+    int t = strlen(ar);
+    for (int i = 0; ar[i] != '\0'; i++)
+    {
+        if (ar[i] == 'A' && i + 2 <= t)
+        {
+            if (ar[i + 1] == 'B' || ar[i + 1] == 'A')
+            {
+                if (ar[i + 2] == 'B' || ar[i + 2] == 'A' || ar[i + 2] == 'C')
+                {
+                    count++;
+                }
+            }
+        }
+    }
+    if (count)
+    {
+        printf("Yes\n");
+    }
+    else
+        printf("No\n");
 
     return 0;
 }

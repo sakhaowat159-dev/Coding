@@ -1,34 +1,27 @@
 #include <stdio.h>
 int main()
 {
+    long long int a, count = 0;
+    scanf("%lld", &a);
 
-    int a;
-    scanf("%d", &a);
-    char arr[a + 1];
-
-    for (int i = 0; i < a + 1; i++)
+    while (a > 1)
     {
-        scanf("%d", arr[i]);
-    }
+        count = 0;
+        if (a % 2 == 0)
+        {
 
- for (int i = 0; i < a + 1; i++)
+            a = a / 2;
+            count++;
+        }
+        else
+        break;
+    }
+    if (count)
     {
-        fre[]
+        printf("Ferocious Angry Fighter\n");
     }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    else
+        printf("HailaYehKyaHua\n");
 
     return 0;
 }
